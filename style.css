@@ -601,7 +601,7 @@ a {
   width: var(--pct);
 }
 
-/* 7ª card sola nell'ultima riga → si centra nella colonna di mezzo */
+/* Card sola nell'ultima riga (es. la 10ª) → si centra nella colonna di mezzo */
 .skill-card:last-child:nth-child(3n+1) {
   grid-column: 2 / 3;
 }
@@ -951,6 +951,11 @@ a {
 
   .skills-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Sotto le 3 colonne il posizionamento forzato non serve più */
+  .skill-card:last-child:nth-child(3n+1) {
+    grid-column: auto;
   }
 
   .contact-grid {
